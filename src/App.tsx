@@ -262,7 +262,7 @@ export default function App() {
     try {
       const f = await exportSide('front');
       await wait(350);
-      const b = await exportSide('back');
+      await exportSide('back');
       showToast(`Front and back PNGs saved · ${f.width} × ${f.height} px`);
     } catch {
       showToast('Export failed. Please try again.', 'error');
