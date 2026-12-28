@@ -16,7 +16,7 @@ export const BASE_DEFS: SideMap<BaseDef> = {
   front: {
     id: 'front',
     label: 'Front',
-    photo: `${base}bases/front-demo.webp`,
+    photo: `${base}bases/front-demo.avif`,
     foreground: `${base}bases/front-foreground.webp`,
     buttons: `${base}bases/front-buttons.webp`,
     placket: `${base}bases/front-placket.webp`,
@@ -24,7 +24,7 @@ export const BASE_DEFS: SideMap<BaseDef> = {
   back: {
     id: 'back',
     label: 'Back',
-    photo: `${base}bases/back-demo.webp`,
+    photo: `${base}bases/back-demo.avif`,
     foreground: `${base}bases/back-foreground.webp`,
     buttons: null,
     placket: null,
